@@ -77,6 +77,12 @@ export function viewOverview() {
     <p class="sub">From 119 million at the 1971 census to an estimated 281.6 million in mid-2024. The curve is still rising, but each decade adds a smaller percentage than the last: the demographic dividend window is open now.</p>
     <div class="panel"><h3>Population, millions (census &amp; estimates)</h3>${lineChart(POPULATION_SERIES, { unit: " million" })}</div>
   </section>
+  <section class="block"><h2>Did you know?</h2>
+    <div class="two-col">
+      <div class="panel"><h3>More people than Brazil + Canada combined… almost</h3><p>Indonesia's 281.6 million people would make it the fourth-largest country on Earth by population — behind only India, China and the United States — spread across more than 17,000 islands and three time zones.</p></div>
+      <div class="panel"><h3>A new capital is rising</h3><p>Nusantara, in East Kalimantan, is being built to relieve Jakarta — which is both congested and, in its northern districts, subsiding. East Kalimantan's density today: just 32 people per km², against Jakarta's 16,158.</p></div>
+    </div>
+  </section>
   <section class="block"><h2>Where to go next</h2>
     <div class="two-col">
       <div class="panel"><h3>Economy</h3><p>Growth bounced back after the 2020 contraction and has held near 5% since. See sector shares, inflation and export partners.</p><p><a href="#/economy">Explore the economy →</a></p></div>
